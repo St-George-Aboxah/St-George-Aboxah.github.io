@@ -1,1 +1,18 @@
-{"items":[]}
+{
+  "items": [
+    {
+      "title": "لحن كطاطو الكبير — «كرحمتك يا رب الكبير»",
+      "cantor": "المعلم توفيق",
+      "type": "audio",
+      "file": "assets/hymns/ketato-hymn-tawfik.mp3",
+      "dur": "١:٥٤"
+    },
+    {
+      "title": "تأمل: كل واحد مننا شايفه يسوع",
+      "cantor": "الأنبا ميخائيل مطران أسيوط",
+      "type": "audio",
+      "file": "assets/hymns/anba-mikhail-reflection.mp3",
+      "dur": "٠:٣٩"
+    }
+  ]
+}
