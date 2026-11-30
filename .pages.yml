@@ -1,0 +1,266 @@
+# إعدادات لوحة التحرير Pages CMS (pagescms.org) — كنيسة مارجرجس والأنبا رويس، أبوكساه
+# الملف ده بيوصف لريمون إيه اللي يقدر يعدّله من المتصفح. التعديل بيحفظ في الملفات دي،
+# وبعدين GitHub Actions بيعيد بناء الموقع وينشره تلقائيًا.
+
+media:
+  input: assets/photos
+  output: /assets/photos
+  extensions:
+    - jpg
+    - jpeg
+    - png
+    - webp
+
+content:
+  - name: masses
+    label: مواعيد القداسات
+    type: file
+    path: content/masses.json
+    fields:
+      - name: items
+        label: القداسات
+        type: object
+        list:
+          collapsible:
+            summary: '{day} — {name} — {time}'
+        fields:
+          - name: day
+            label: اليوم
+            type: string
+            required: true
+          - name: name
+            label: اسم القداس
+            type: string
+            required: true
+          - name: time
+            label: التوقيت
+            type: string
+            required: true
+          - name: short
+            label: الاسم المختصر (يظهر في الرئيسية)
+            type: string
+          - name: confirmed
+            label: مؤكد من الكنيسة
+            type: boolean
+
+  - name: meetings
+    label: مواعيد الاجتماعات
+    type: file
+    path: content/meetings.json
+    fields:
+      - name: items
+        label: الاجتماعات
+        type: object
+        list:
+          collapsible:
+            summary: '{day} — {name} — {time}'
+        fields:
+          - name: day
+            label: اليوم
+            type: string
+            required: true
+          - name: name
+            label: اسم الاجتماع
+            type: string
+            required: true
+          - name: time
+            label: التوقيت
+            type: string
+            required: true
+          - name: short
+            label: الاسم المختصر (يظهر في الرئيسية)
+            type: string
+          - name: confirmed
+            label: مؤكد من الكنيسة
+            type: boolean
+
+  - name: sayings
+    label: أقوال الآباء
+    type: file
+    path: content/sayings.json
+    fields:
+      - name: items
+        label: الأقوال
+        type: object
+        list:
+          collapsible:
+            summary: '{w} — {t}'
+        fields:
+          - name: t
+            label: نص القول
+            type: text
+            required: true
+          - name: w
+            label: صاحب القول
+            type: string
+            required: true
+          - name: s
+            label: المصدر
+            type: string
+
+  - name: verses
+    label: آيات اليوم
+    type: file
+    path: content/verses.json
+    fields:
+      - name: items
+        label: الآيات
+        type: object
+        list:
+          collapsible:
+            summary: '{r} — {t}'
+        fields:
+          - name: t
+            label: نص الآية
+            type: text
+            required: true
+          - name: r
+            label: المرجع
+            type: string
+            required: true
+
+  - name: news
+    label: الأخبار
+    type: file
+    path: content/news.json
+    fields:
+      - name: items
+        label: الأخبار المنشورة
+        type: object
+        list:
+          collapsible:
+            summary: '{date} — {title}'
+        fields:
+          - name: date
+            label: التاريخ
+            type: string
+            required: true
+          - name: title
+            label: العنوان
+            type: string
+            required: true
+          - name: text
+            label: النص
+            type: text
+            required: true
+          - name: sample
+            label: نموذج للعرض (يظهر عليها «نموذج»)
+            type: boolean
+
+  - name: sermons
+    label: العظات والتأملات
+    type: file
+    path: content/sermons.json
+    fields:
+      - name: items
+        label: العظات والتأملات
+        type: object
+        list:
+          collapsible:
+            summary: '{title} — {speaker} — {date}'
+        fields:
+          - name: title
+            label: العنوان
+            type: string
+          - name: date
+            label: التاريخ (اختياري)
+            type: string
+          - name: speaker
+            label: المتكلم
+            type: string
+          - name: type
+            label: النوع (text نص / audio صوت / video فيديو)
+            type: string
+            required: true
+          - name: text
+            label: النص (للتأمل المكتوب)
+            type: text
+          - name: link
+            label: الرابط (للصوت أو الفيديو)
+            type: string
+
+  - name: books
+    label: كتب المكتبة
+    type: file
+    path: content/books.json
+    fields:
+      - name: items
+        label: الكتب
+        type: object
+        list:
+          collapsible:
+            summary: '{title} — {author}'
+        fields:
+          - name: title
+            label: عنوان الكتاب
+            type: string
+            required: true
+          - name: author
+            label: المؤلف
+            type: string
+          - name: cat
+            label: التصنيف
+            type: string
+          - name: pages
+            label: عدد الصفحات
+            type: number
+          - name: file
+            label: مسار الملف (assets/books/...)
+            type: string
+            required: true
+
+  - name: photos
+    label: صور الكنيسة
+    type: file
+    path: content/photos.json
+    fields:
+      - name: items
+        label: الصور
+        type: object
+        list:
+          collapsible:
+            summary: '{caption}'
+        fields:
+          - name: file
+            label: الصورة
+            type: image
+            required: true
+          - name: caption
+            label: التعليق تحت الصورة
+            type: string
+          - name: alt
+            label: وصف للصورة (لقارئ الشاشة)
+            type: string
+          - name: credit
+            label: حقوق/المصور (اختياري)
+            type: string
+          - name: fit
+            label: عرض الصورة كاملة (بدون قص)
+            type: boolean
+
+  - name: site
+    label: بيانات التواصل
+    type: file
+    path: content/site.json
+    fields:
+      - name: address
+        label: العنوان
+        type: string
+      - name: phone
+        label: تليفون الكنيسة
+        type: string
+      - name: email
+        label: البريد الإلكتروني
+        type: string
+      - name: eparchy
+        label: الإيبارشية
+        type: string
+
+actions:
+  - name: deploy
+    label: نشر الموقع
+    workflow: deploy.yml
+
+settings:
+  content:
+    merge: true

@@ -1,0 +1,298 @@
+{
+  "items": [
+    {
+      "title": "أسئلة عن الصوم",
+      "author": "",
+      "cat": "خدمة وتداريب",
+      "pages": 5,
+      "file": "assets/books/fasting-questions.pdf"
+    },
+    {
+      "title": "ترتيب أسبوع الولادة — صلاة الطشت (الحميم)",
+      "author": "",
+      "cat": "طقوس",
+      "pages": 7,
+      "file": "assets/books/week-of-birth-tusht.pdf"
+    },
+    {
+      "title": "المراكز الرسولية في الشرق — القرن الأول الميلادي",
+      "author": "",
+      "cat": "تاريخ الكنيسة",
+      "pages": 3,
+      "file": "assets/books/apostolic-sees-east.pdf"
+    },
+    {
+      "title": "القديس أثناسيوس الرسولي",
+      "author": "د. نصحي عبد الشهيد",
+      "cat": "سير قديسين",
+      "pages": 16,
+      "file": "assets/books/st-athanasius-noshy.pdf"
+    },
+    {
+      "title": "لاهوت مقارن — منهج إعداد خدام",
+      "author": "",
+      "cat": "لاهوت",
+      "pages": 10,
+      "file": "assets/books/comparative-theology-servants.pdf"
+    },
+    {
+      "title": "النيائح في العهد القديم",
+      "author": "",
+      "cat": "دراسة كتابية",
+      "pages": 9,
+      "file": "assets/books/ot-oblations.pdf"
+    },
+    {
+      "title": "الدفاع عن قانون إيمان نيقية",
+      "author": "القديس أثناسيوس الرسولي",
+      "cat": "آبائيات",
+      "pages": 7,
+      "file": "assets/books/athanasius-defense-nicaea.pdf"
+    },
+    {
+      "title": "القرن الثاني — الهرطقات والبدع والضلالات",
+      "author": "",
+      "cat": "تاريخ الكنيسة",
+      "pages": 2,
+      "file": "assets/books/second-century-heresies.pdf"
+    },
+    {
+      "title": "جدول مقارنة بين الذبائح الخمس",
+      "author": "",
+      "cat": "دراسة كتابية",
+      "pages": 2,
+      "file": "assets/books/five-sacrifices-comparison.pdf"
+    },
+    {
+      "title": "شهود يهوه وبدعهم",
+      "author": "قداسة البابا شنودة الثالث",
+      "cat": "عقيدة",
+      "pages": 78,
+      "file": "assets/books/jehovahs-witnesses-shenouda.pdf"
+    },
+    {
+      "title": "كريستولوجيا القديس أثناسيوس",
+      "author": "الأنبا بيشوي",
+      "cat": "لاهوت",
+      "pages": 4,
+      "file": "assets/books/athanasius-christology-bishoy.pdf"
+    },
+    {
+      "title": "طقس صلاة الحميم (الطشت)",
+      "author": "القس يعقوب ناديان",
+      "cat": "طقوس",
+      "pages": 36,
+      "file": "assets/books/hamim-prayer.pdf"
+    },
+    {
+      "title": "الصوم ذبيحة حب — التدريب الثالث",
+      "author": "",
+      "cat": "خدمة وتداريب",
+      "pages": 2,
+      "file": "assets/books/fasting-training-3.pdf"
+    },
+    {
+      "title": "سفر القضاة — مدخل وتفسير",
+      "author": "",
+      "cat": "تفسير",
+      "pages": 12,
+      "file": "assets/books/judges-intro.pdf"
+    },
+    {
+      "title": "رسالة يوحنا الأولى",
+      "author": "",
+      "cat": "تفسير",
+      "pages": 42,
+      "file": "assets/books/first-john.pdf"
+    },
+    {
+      "title": "تفسير القديس أثناسيوس للآيات التي استخدمها الأريوسيون",
+      "author": "د. وهيب قزمان",
+      "cat": "آبائيات",
+      "pages": 16,
+      "file": "assets/books/athanasius-arius-verses.pdf"
+    },
+    {
+      "title": "الصوم",
+      "author": "",
+      "cat": "روحيات",
+      "pages": 15,
+      "file": "assets/books/fasting-book.pdf"
+    },
+    {
+      "title": "المسيح في رسائل القديس أثناسيوس",
+      "author": "ت: صموئيل كامل عبد السيد ود. نصحي عبد الشهيد",
+      "cat": "آبائيات",
+      "pages": 99,
+      "file": "assets/books/christ-athanasius-letters.pdf"
+    },
+    {
+      "title": "مقدمة الأسفار التاريخية بعد السبي",
+      "author": "",
+      "cat": "تفسير",
+      "pages": 17,
+      "file": "assets/books/post-exile-books-intro.pdf"
+    },
+    {
+      "title": "فن دراسة قصص العهد القديم",
+      "author": "",
+      "cat": "دراسة كتابية",
+      "pages": 18,
+      "file": "assets/books/ot-stories-study.pdf"
+    },
+    {
+      "title": "لاهوت المسيح عند آباء ما قبل نيقية",
+      "author": "أسرة القديس ديديموس الضرير",
+      "cat": "لاهوت",
+      "pages": 66,
+      "file": "assets/books/christology-pre-nicaea.pdf"
+    },
+    {
+      "title": "رياح السبتين الأدفنتست",
+      "author": "قداسة البابا شنودة الثالث",
+      "cat": "عقيدة",
+      "pages": 83,
+      "file": "assets/books/adventists-shenouda.pdf"
+    },
+    {
+      "title": "شرح قانون الإيمان — من رسائل القديس كيرلس",
+      "author": "مؤسسة القديس أنطونيوس",
+      "cat": "آبائيات",
+      "pages": 30,
+      "file": "assets/books/cyril-creed-commentary.pdf"
+    },
+    {
+      "title": "شريعة الذبائح (سفر اللاويين) — الكورس السادس",
+      "author": "",
+      "cat": "دراسة كتابية",
+      "pages": 31,
+      "file": "assets/books/leviticus-course.pdf"
+    },
+    {
+      "title": "أسفار المملكة (صموئيل والملوك وأخبار الأيام)",
+      "author": "",
+      "cat": "تفسير",
+      "pages": 43,
+      "file": "assets/books/kingdom-books.pdf"
+    },
+    {
+      "title": "حياة قسطنطين العظيم",
+      "author": "يوسابيوس القيصري — تحرير رشد داود",
+      "cat": "تاريخ الكنيسة",
+      "pages": 168,
+      "file": "assets/books/life-of-constantine-eusebius.pdf"
+    },
+    {
+      "title": "هكذا أحب الله العالم",
+      "author": "",
+      "cat": "روحيات",
+      "pages": 76,
+      "file": "assets/books/god-so-loved-the-world.pdf"
+    },
+    {
+      "title": "الدفاع عن الهروب",
+      "author": "القديس أثناسيوس الرسولي",
+      "cat": "آبائيات",
+      "pages": 58,
+      "file": "assets/books/athanasius-defense-of-flight.pdf"
+    },
+    {
+      "title": "تجسد الكلمة",
+      "author": "القديس أثناسيوس الرسولي",
+      "cat": "آبائيات",
+      "pages": 236,
+      "file": "assets/books/athanasius-incarnation.pdf"
+    },
+    {
+      "title": "القديس البابا أثناسيوس الرسولي حامي الإيمان",
+      "author": "الأنبا غريغوريوس",
+      "cat": "سير قديسين",
+      "pages": 167,
+      "file": "assets/books/athanasius-gregorius-bio.pdf"
+    },
+    {
+      "title": "أعمال الرسل (الإبركسيس)",
+      "author": "مدرسة الشمامسة — العذراء الدقي",
+      "cat": "تفسير",
+      "pages": 28,
+      "file": "assets/books/acts-deacons-school.pdf"
+    },
+    {
+      "title": "قراءة في ألحان الصوم المقدس",
+      "author": "",
+      "cat": "ألحان",
+      "pages": 73,
+      "file": "assets/books/lent-hymns-reading.pdf"
+    },
+    {
+      "title": "ملخص سفر التكوين",
+      "author": "",
+      "cat": "دراسة كتابية",
+      "pages": 57,
+      "file": "assets/books/genesis-summary.pdf"
+    },
+    {
+      "title": "نظرة شاملة لعلم الباترولوجي في الستة قرون الأولى",
+      "author": "",
+      "cat": "آبائيات",
+      "pages": 516,
+      "file": "assets/books/patrology-six-centuries.pdf"
+    },
+    {
+      "title": "سفر التكوين — مدخل وملخص",
+      "author": "",
+      "cat": "تفسير",
+      "pages": 46,
+      "file": "assets/books/genesis-intro.pdf"
+    },
+    {
+      "title": "مهرجان الكرازة المرقسية ٢٠٢٦ — سمعان الشيخ (الحكماء)",
+      "author": "أسقفية الشباب — مهرجان الكرازة المرقسية",
+      "cat": "خدمة وتداريب",
+      "pages": 57,
+      "file": "assets/books/keraza-festival-2026-hokamaa.pdf"
+    },
+    {
+      "title": "القديس أثناسيوس والدفاع عن الإيمان المسيحي",
+      "author": "الأنبا بيشوي",
+      "cat": "سير قديسين",
+      "pages": 50,
+      "file": "assets/books/athanasius-defense-of-faith-bishoy.pdf"
+    },
+    {
+      "title": "دفاع عن قانون إيمان مجمع نيقية",
+      "author": "القديس أثناسيوس الرسولي",
+      "cat": "آبائيات",
+      "pages": 35,
+      "file": "assets/books/nicaea-creed-defense-athanasius.pdf"
+    },
+    {
+      "title": "أريوس وهرطقته",
+      "author": "قداسة البابا شنودة الثالث",
+      "cat": "عقيدة",
+      "pages": 114,
+      "file": "assets/books/arius-and-his-heresy-shenouda.pdf"
+    },
+    {
+      "title": "مهرجان الكرازة المرقسية ٢٠٢٦ — أسرة القديسين بولس وسيلا",
+      "author": "أسقفية الشباب — مهرجان الكرازة المرقسية",
+      "cat": "خدمة وتداريب",
+      "pages": 57,
+      "file": "assets/books/keraza-festival-2026-paul-silas.pdf"
+    },
+    {
+      "title": "الحركة الغنوصية في أفكارها ووثائقها",
+      "author": "الخوري بولس الفغالي",
+      "cat": "عقيدة",
+      "pages": 260,
+      "file": "assets/books/gnosticism-filghali.pdf"
+    },
+    {
+      "title": "وثائق حياة القديس أثناسيوس الرسولي — الكتاب الثالث (اليوبيل العالمي لمرور ١٦ قرنًا على نياحته)",
+      "author": "إبراهيم صبحي يعقوب",
+      "cat": "سير قديسين",
+      "pages": 337,
+      "file": "assets/books/athanasius-jubilee-documents-3.pdf"
+    }
+  ]
+}

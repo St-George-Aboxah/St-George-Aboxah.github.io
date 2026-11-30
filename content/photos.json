@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "file": "church-7.jpg",
+   "caption": "واجهة الكنيسة والسلالم",
+   "alt": "واجهة الكنيسة والسلالم",
+   "fit": false
+  },
+  {
+   "file": "church-4.jpg",
+   "caption": "الكنيسة بالليل",
+   "alt": "الكنيسة بالليل",
+   "fit": false
+  },
+  {
+   "file": "church-6.jpg",
+   "caption": "المذبح",
+   "alt": "مذبح الكنيسة",
+   "fit": false
+  },
+  {
+   "file": "priests-together.jpg",
+   "caption": "الآباء كهنة الكنيسة",
+   "alt": "الآباء كهنة الكنيسة",
+   "fit": true
+  },
+  {
+   "file": "church-1.jpg",
+   "caption": "الواجهة",
+   "alt": "واجهة الكنيسة",
+   "fit": true,
+   "credit": "تصوير: مينا وهبة"
+  },
+  {
+   "file": "church-3.jpg",
+   "caption": "الواجهة عن قرب",
+   "alt": "واجهة الكنيسة عن قرب",
+   "fit": true,
+   "credit": "تصوير: مينا وهبة"
+  },
+  {
+   "file": "church-2.jpg",
+   "caption": "الواجهة نهارًا",
+   "alt": "واجهة الكنيسة نهارًا",
+   "fit": true,
+   "credit": "تصوير: مينا وهبة"
+  }
+ ]
+}

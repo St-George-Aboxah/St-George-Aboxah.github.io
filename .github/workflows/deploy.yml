@@ -18,12 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Unpack asset bundles
-        run: |
-          set -e
-          for p in texts fonts photos icons; do
-            cat bundles/$p.b64* | base64 -d | tar xz
-          done
+
       - name: Build pages
         run: python3 build.py
       - name: Prepare _site
