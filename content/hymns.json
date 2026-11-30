@@ -90,6 +90,13 @@
       "type": "audio",
       "file": "assets/hymns/beytamenny-haidy.mp3",
       "dur": "٤:٣٤"
+    },
+    {
+      "title": "اللحن الروحاني «نجينا»",
+      "cantor": "القس موسى رشدي",
+      "type": "audio",
+      "file": "assets/hymns/nagina-mousa.mp3",
+      "dur": "٣:٢١"
     }
   ]
 }
