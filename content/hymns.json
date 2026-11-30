@@ -20,6 +20,13 @@
       "type": "audio",
       "file": "assets/hymns/ya-lesan-abouna-mousa.m4a",
       "dur": "٣:٤٧"
+    },
+    {
+      "title": "ترنيمة «ولا زيك في الطيبة ألاقي» (بتخبط بابي وبتزورني)",
+      "cantor": "",
+      "type": "audio",
+      "file": "assets/hymns/wala-zek-fel-teiba.m4a",
+      "dur": "٤:٥٦"
     }
   ]
 }
