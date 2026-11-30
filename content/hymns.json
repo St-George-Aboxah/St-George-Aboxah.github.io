@@ -146,6 +146,13 @@
       "type": "audio",
       "file": "assets/hymns/ohebny-qowwa-fadia.mp3",
       "dur": "٤:٤٩"
+    },
+    {
+      "title": "ترنيمة «تحنن» — من ألبوم استجاب",
+      "cantor": "مريم حلمي — كورال مار إفرام السرياني",
+      "type": "audio",
+      "file": "assets/hymns/tahannon-mariam.mp3",
+      "dur": "٤:٠٣"
     }
   ]
 }
