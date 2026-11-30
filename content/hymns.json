@@ -153,6 +153,13 @@
       "type": "audio",
       "file": "assets/hymns/tahannon-mariam.mp3",
       "dur": "٤:٠٣"
+    },
+    {
+      "title": "ترنيمة «ليك صرفة» — من ألبوم رسايل",
+      "cantor": "هايدي منتصر",
+      "type": "audio",
+      "file": "assets/hymns/leek-sarfa-haidy.mp3",
+      "dur": "٣:١٠"
     }
   ]
 }
