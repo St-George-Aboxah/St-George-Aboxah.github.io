@@ -195,6 +195,13 @@
       "type": "audio",
       "file": "assets/hymns/yeshhadlak-qalb-dawoud.mp3",
       "dur": "٤:٢٧"
+    },
+    {
+      "title": "ترنيمة «أنت لم تنصت»",
+      "cantor": "كورال أبو فام",
+      "type": "audio",
+      "file": "assets/hymns/enta-lam-tansot-abofam.mp3",
+      "dur": "٩:٥٩"
     }
   ]
 }
