@@ -139,6 +139,13 @@
       "type": "audio",
       "file": "assets/hymns/amhelny-waqt-david-heart.mp3",
       "dur": "٥:١٢"
+    },
+    {
+      "title": "ترنيمة «إوهبني قوة»",
+      "cantor": "فاديا بزي",
+      "type": "audio",
+      "file": "assets/hymns/ohebny-qowwa-fadia.mp3",
+      "dur": "٤:٤٩"
     }
   ]
 }
