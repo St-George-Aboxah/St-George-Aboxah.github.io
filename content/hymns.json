@@ -41,6 +41,13 @@
       "type": "audio",
       "file": "assets/hymns/ana-lastu-baidan-mariam.mp3",
       "dur": "٥:٢٥"
+    },
+    {
+      "title": "اللحن الروحاني «فخور أنا بيه»",
+      "cantor": "القس موسى رشدي",
+      "type": "audio",
+      "file": "assets/hymns/fakhour-ana-bih-mousa.mp3",
+      "dur": "٦:٠٣"
     }
   ]
 }
