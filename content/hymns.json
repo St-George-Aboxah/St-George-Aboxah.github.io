@@ -160,6 +160,13 @@
       "type": "audio",
       "file": "assets/hymns/leek-sarfa-haidy.mp3",
       "dur": "٣:١٠"
+    },
+    {
+      "title": "ترنيمة «روح وحياة» — من ألبوم روح وحياة",
+      "cantor": "مريم حلمي",
+      "type": "audio",
+      "file": "assets/hymns/rouh-w-hayah-mariam.mp3",
+      "dur": "٥:١٢"
     }
   ]
 }
