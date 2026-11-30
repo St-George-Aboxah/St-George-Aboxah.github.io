@@ -13,6 +13,13 @@
       "type": "audio",
       "file": "assets/hymns/anba-mikhail-reflection.mp3",
       "dur": "٠:٣٩"
+    },
+    {
+      "title": "ترنيمة «يا لسان» — من ترانيم فيلم أيخ",
+      "cantor": "أبونا موسى رشدي",
+      "type": "audio",
+      "file": "assets/hymns/ya-lesan-abouna-mousa.m4a",
+      "dur": "٣:٤٧"
     }
   ]
 }
