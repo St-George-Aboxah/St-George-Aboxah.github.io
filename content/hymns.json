@@ -132,6 +132,13 @@
       "type": "audio",
       "file": "assets/hymns/mabtsebnish-malakout.mp3",
       "dur": "٤:٥٤"
+    },
+    {
+      "title": "ترنيمة «امهلني وقتًا»",
+      "cantor": "فريق قلب داود",
+      "type": "audio",
+      "file": "assets/hymns/amhelny-waqt-david-heart.mp3",
+      "dur": "٥:١٢"
     }
   ]
 }
