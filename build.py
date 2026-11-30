@@ -100,6 +100,7 @@ def header(active=""):
       {a("church.html","الكنيسة","church")}
       {a("library.html","المكتبة","library")}
       {a("sermons.html","العظات والتأملات","sermons")}
+      {a("hymns.html","الترانيم","hymns")}
       {a("activities.html","الأنشطة","activities")}
       {a("gallery.html","الصور","gallery")}
       {a("news.html","الأخبار","news")}
@@ -115,6 +116,7 @@ def header(active=""):
         {a("church.html","الكنيسة","church")}
         {a("library.html","المكتبة","library")}
         {a("sermons.html","العظات والتأملات","sermons")}
+        {a("hymns.html","الترانيم","hymns")}
         {a("activities.html","الأنشطة","activities")}
         {a("gallery.html","الصور","gallery")}
         {a("news.html","الأخبار","news")}
@@ -145,6 +147,7 @@ def footer():
         <li><a href="church.html">الكنيسة</a></li>
         <li><a href="library.html">المكتبة</a></li>
         <li><a href="sermons.html">العظات والتأملات</a></li>
+        <li><a href="hymns.html">الترانيم والألحان</a></li>
         <li><a href="activities.html">الأنشطة والرحلات</a></li>
         <li><a href="news.html">الأخبار</a></li>
         <li><a href="gallery.html">الصور</a></li>
@@ -240,6 +243,42 @@ def books_section():
 </section>
 
 '''
+
+HYMNS = _load("hymns.json", [])
+
+def hymn_row(h):
+    title = _html.escape(h.get("title", ""))
+    cantor = _html.escape(h.get("cantor", ""))
+    dur = _html.escape(h.get("dur", ""))
+    t = h.get("type", "audio")
+    src_f = _html.escape(h.get("file", "") or h.get("link", ""))
+    ext = ' target="_blank" rel="noopener"' if h.get("link") else ""
+    meta = " · ".join(x for x in [cantor, dur] if x)
+    if t == "pdf":
+        return f'''<a class="audio" href="{src_f}" target="_blank" rel="noopener"><div class="play">{IC_BOOK}</div><div class="audio-txt"><b>{title}</b><span>{meta}</span></div><span class="dur">PDF</span></a>
+      '''
+    if h.get("link"):
+        return f'''<a class="audio" href="{src_f}"{ext}><div class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></div><div class="audio-txt"><b>{title}</b><span>{meta}</span></div><span class="dur">استمع ←</span></a>
+      '''
+    return f'''<div class="audio hymn-audio"><div class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></div><div class="audio-txt"><b>{title}</b><span>{meta}</span><audio controls preload="none" src="{src_f}" style="width:100%;margin-top:6px;height:36px"></audio></div><a class="dur" href="{src_f}" download>حمّل ←</a></div>
+      '''
+
+def hymns_page_body():
+    if not HYMNS:
+        inner = '<div class="card"><div class="body"><h3>لسه مفيش ترانيم مضافة</h3><p>ترانيم وألحان الكنيسة هتتعرض هنا للاستماع والتحميل.</p><span class="pill-note">يُضاف لاحقًا</span></div></div>'
+        wrap = f'<div class="cards">{inner}</div>'
+    else:
+        wrap = '<div class="audio-list">' + "".join(hymn_row(h) for h in HYMNS) + '</div>'
+    return f'''<section class="lib">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" style="color:var(--gold)">الترانيم والألحان</div>
+      <h2>الترانيم والألحان</h2>
+      <p>ترانيم وألحان الكنيسة للاستماع المباشر أو التحميل.</p>
+    </div>
+    {wrap}
+  </div>
+</section>'''
 
 SERMON_TYPES = {"text": "تأمل مكتوب", "audio": "عظة صوتية", "video": "عظة فيديو"}
 
@@ -760,6 +799,7 @@ pages = [
     ("church.html", "الكنيسة", church_body, "church", "تاريخ الكنيسة والرعاة"),
     ("library.html", "المكتبة", library_body, "library", "كتب وعظات وتأملات ودراسة كتاب"),
     ("sermons.html", "العظات والتأملات", sermons_page_body(), "sermons", "عظات وتأملات آباء الكنيسة"),
+    ("hymns.html", "الترانيم والألحان", hymns_page_body(), "hymns", "ترانيم وألحان الكنيسة للاستماع والتحميل"),
     ("activities.html", "الأنشطة والرحلات", activities_body, "activities", "أنشطة الكنيسة والرحلات"),
     ("news.html", "الأخبار", news_body, "news", "أخبار الكنيسة"),
     ("gallery.html", "الصور", gallery_body, "gallery", "صور الكنيسة"),

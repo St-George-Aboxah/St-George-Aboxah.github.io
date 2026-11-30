@@ -179,6 +179,39 @@ content:
             label: الرابط (للصوت أو الفيديو)
             type: string
 
+  - name: hymns
+    label: الترانيم والألحان
+    type: file
+    path: content/hymns.json
+    fields:
+      - name: items
+        label: الترانيم
+        type: object
+        list:
+          collapsible:
+            summary: '{title} — {cantor}'
+        fields:
+          - name: title
+            label: اسم الترنيمة
+            type: string
+            required: true
+          - name: cantor
+            label: المترنم / الفريق
+            type: string
+          - name: type
+            label: النوع (audio صوت / pdf ملف / link رابط)
+            type: string
+            required: true
+          - name: file
+            label: مسار الملف (assets/hymns/...)
+            type: string
+          - name: link
+            label: أو رابط خارجي
+            type: string
+          - name: dur
+            label: المدة (اختياري)
+            type: string
+
   - name: books
     label: كتب المكتبة
     type: file
