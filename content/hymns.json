@@ -167,6 +167,20 @@
       "type": "audio",
       "file": "assets/hymns/rouh-w-hayah-mariam.mp3",
       "dur": "٥:١٢"
+    },
+    {
+      "title": "ترنيمة «تدللني»",
+      "cantor": "قناة Jesus is the king",
+      "type": "audio",
+      "file": "assets/hymns/todallolny.mp3",
+      "dur": "٤:١٠"
+    },
+    {
+      "title": "طلبات أسبوع الآلام",
+      "cantor": "أبونا رويس فريد",
+      "type": "audio",
+      "file": "assets/hymns/holy-week-requests-abouna-roweiss.mp3",
+      "dur": "٧:٢٣"
     }
   ]
 }
