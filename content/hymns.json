@@ -34,6 +34,13 @@
       "type": "audio",
       "file": "assets/hymns/genah-maksour-haidy.mp3",
       "dur": "٤:٠٩"
+    },
+    {
+      "title": "ترنيمة «أنا لست بعيدًا»",
+      "cantor": "مريم حلمي — كورال مار إفرام السرياني",
+      "type": "audio",
+      "file": "assets/hymns/ana-lastu-baidan-mariam.mp3",
+      "dur": "٥:٢٥"
     }
   ]
 }
