@@ -76,6 +76,13 @@
       "type": "audio",
       "file": "assets/hymns/mabteksefnish-haidy.mp3",
       "dur": "٣:٣١"
+    },
+    {
+      "title": "ميدلي للميلاد",
+      "cantor": "القس بقطر نسيم",
+      "type": "audio",
+      "file": "assets/hymns/nativity-medley-boktor.mp3",
+      "dur": "٨:٠٦"
     }
   ]
 }
