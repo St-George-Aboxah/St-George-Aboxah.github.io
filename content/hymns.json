@@ -27,6 +27,13 @@
       "type": "audio",
       "file": "assets/hymns/wala-zek-fel-teiba.m4a",
       "dur": "٤:٥٦"
+    },
+    {
+      "title": "ترنيمة «جناح مكسور»",
+      "cantor": "هايدي منتصر",
+      "type": "audio",
+      "file": "assets/hymns/genah-maksour-haidy.mp3",
+      "dur": "٤:٠٩"
     }
   ]
 }
