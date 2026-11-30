@@ -125,6 +125,13 @@
       "type": "audio",
       "file": "assets/hymns/hymn-18-unidentified.mp3",
       "dur": "٣:٤٤"
+    },
+    {
+      "title": "ترنيمة «مابتسيبنيش»",
+      "cantor": "كورال أبناء الملكوت",
+      "type": "audio",
+      "file": "assets/hymns/mabtsebnish-malakout.mp3",
+      "dur": "٤:٥٤"
     }
   ]
 }
