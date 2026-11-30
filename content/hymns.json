@@ -97,6 +97,13 @@
       "type": "audio",
       "file": "assets/hymns/nagina-mousa.mp3",
       "dur": "٣:٢١"
+    },
+    {
+      "title": "ترنيمة «بتتحملني»",
+      "cantor": "فريق أوميجا (Omega Band)",
+      "type": "audio",
+      "file": "assets/hymns/betthamlny-omega.mp3",
+      "dur": "٤:٣٠"
     }
   ]
 }
