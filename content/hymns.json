@@ -111,6 +111,20 @@
       "type": "audio",
       "file": "assets/hymns/ve-etaf-inef.mp3",
       "dur": "٧:٤٣"
+    },
+    {
+      "title": "مديح «طوباك يا أبونا فالتاؤس — يا نسر البرية»",
+      "cantor": "القس موسى رشدي",
+      "type": "audio",
+      "file": "assets/hymns/toubak-abouna-faltaos.mp3",
+      "dur": "٤:٢٠"
+    },
+    {
+      "title": "ترنيمة ١٨ (بدون عنوان بعد)",
+      "cantor": "",
+      "type": "audio",
+      "file": "assets/hymns/hymn-18-unidentified.mp3",
+      "dur": "٣:٤٤"
     }
   ]
 }
