@@ -48,6 +48,27 @@
       "type": "audio",
       "file": "assets/hymns/fakhour-ana-bih-mousa.mp3",
       "dur": "٦:٠٣"
+    },
+    {
+      "title": "ترنيمة «يفرحني»",
+      "cantor": "ديفيد ناجح",
+      "type": "audio",
+      "file": "assets/hymns/yafrahny-david.mp3",
+      "dur": "٦:٢٨"
+    },
+    {
+      "title": "ترنيمة «خليني حر»",
+      "cantor": "القس موسى رشدي وكورال سيدة النور",
+      "type": "audio",
+      "file": "assets/hymns/khalliny-horr-mousa.mp3",
+      "dur": "٦:٣٤"
+    },
+    {
+      "title": "اللحن الروحاني «سِتر العلي»",
+      "cantor": "القس موسى رشدي",
+      "type": "audio",
+      "file": "assets/hymns/setr-elali-mousa.mp3",
+      "dur": "٦:٢٧"
     }
   ]
 }
