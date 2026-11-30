@@ -83,6 +83,13 @@
       "type": "audio",
       "file": "assets/hymns/nativity-medley-boktor.mp3",
       "dur": "٨:٠٦"
+    },
+    {
+      "title": "ترنيمة «بيطمني»",
+      "cantor": "هايدي منتصر",
+      "type": "audio",
+      "file": "assets/hymns/beytamenny-haidy.mp3",
+      "dur": "٤:٣٤"
     }
   ]
 }
