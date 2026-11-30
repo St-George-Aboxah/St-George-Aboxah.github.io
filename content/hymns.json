@@ -181,6 +181,20 @@
       "type": "audio",
       "file": "assets/hymns/holy-week-requests-abouna-roweiss.mp3",
       "dur": "٧:٢٣"
+    },
+    {
+      "title": "التوزيع الكيهكي",
+      "cantor": "القيصر بولا منير والخورس",
+      "type": "audio",
+      "file": "assets/hymns/keyahki-bola-mounir.mp3",
+      "dur": "٦:٣٢"
+    },
+    {
+      "title": "ترنيمة «يشهدلك»",
+      "cantor": "كورال قلب داود",
+      "type": "audio",
+      "file": "assets/hymns/yeshhadlak-qalb-dawoud.mp3",
+      "dur": "٤:٢٧"
     }
   ]
 }
