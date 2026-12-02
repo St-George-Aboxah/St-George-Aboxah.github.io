@@ -55,7 +55,7 @@ def head(title, desc=""):
 <script src="assets/pwa.js" defer></script>
 </head>
 <body>
-<div class="review-bar">نسخة تصميم مبدئية للمراجعة · المحتوى والمواعيد <b>تجريبية</b> وغير منشورة على الإنترنت</div>
+<div class="review-bar">نسخة مبدئية قيد المراجعة · بعض المحتوى والمواعيد <b>تجريبية</b> وقابلة للتحديث</div>
 """
 
 # ---------- Coptic date (Anno Martyrum) ----------
