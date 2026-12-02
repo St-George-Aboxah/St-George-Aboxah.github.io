@@ -360,7 +360,8 @@ def gallery_grid():
         src = f if f.startswith(("http", "/", "assets/")) else "assets/photos/" + f
         cls = "g-photo fit" if it.get("fit") else "g-photo"
         by = f'<span class="by">{it["credit"]}</span>' if it.get("credit") else ""
-        out.append(f'      <figure class="{cls}"><a href="{src}"><img src="{src}" alt="{alt}"></a><figcaption>{cap}{by}</figcaption></figure>')
+        figcap = f'<figcaption>{cap}{by}</figcaption>' if (cap or by) else ''
+        out.append(f'      <figure class="{cls}"><a href="{src}"><img src="{src}" alt="{alt}"></a>{figcap}</figure>')
     return "\n".join(out)
 
 def news_cards():
@@ -404,7 +405,7 @@ def hero_art():
     if HERO_MODE == "e":
         return """    <div class="hero-collage">
       <figure class="big"><img src="assets/photos/church-5.jpg" alt="واجهة كنيسة مارجرجس والأنبا رويس بأبوكساه"><figcaption>واجهة الكنيسة · أبوكساه</figcaption></figure>
-      <figure><img src="assets/photos/church-6.jpg" alt="مذبح الكنيسة"><figcaption>المذبح</figcaption></figure>
+      <figure><img src="assets/photos/church-6.jpg" alt="صورة من الكنيسة"></figure>
       <figure><img src="assets/photos/church-4.jpg" alt="الكنيسة ليلًا"><figcaption>الكنيسة ليلًا</figcaption></figure>
     </div>"""
     if HERO_MODE == "d":
@@ -423,7 +424,7 @@ def hero_art():
     </figure>
     <div class="hero-strip">
       <figure><img src="assets/photos/church-5.jpg" alt="واجهة الكنيسة نهارًا"><figcaption>واجهة الكنيسة</figcaption></figure>
-      <figure><img src="assets/photos/church-6.jpg" alt="مذبح الكنيسة"><figcaption>المذبح</figcaption></figure>
+      <figure><img src="assets/photos/church-6.jpg" alt="صورة من الكنيسة"></figure>
       <figure><img src="assets/photos/church-4.jpg" alt="الكنيسة ليلًا"><figcaption>الكنيسة ليلًا</figcaption></figure>
     </div>"""
     return """    <figure class="banner">
@@ -505,7 +506,7 @@ home_body = f"""<section class="hero">
       </div>
     </div>
     <figure class="about-art">
-      <img src="assets/photos/church-6.jpg" alt="مذبح الكنيسة بالزهور">
+      <img src="assets/photos/church-6.jpg" alt="صورة من الكنيسة">
       <figcaption><blockquote>«ادخلوا إلى ديار الرب بالتسبيح»<cite>مزمور ١٠٠: ٤</cite></blockquote></figcaption>
     </figure>
   </div>
@@ -594,7 +595,7 @@ home_body = f"""<section class="hero">
     <div class="g-grid home">
       <figure class="g-photo"><img src="assets/photos/church-7.jpg" alt="واجهة الكنيسة والسلالم"><figcaption>واجهة الكنيسة</figcaption></figure>
       <figure class="g-photo"><img src="assets/photos/church-4.jpg" alt="الكنيسة بالليل"><figcaption>الكنيسة بالليل</figcaption></figure>
-      <figure class="g-photo"><img src="assets/photos/church-6.jpg" alt="مذبح الكنيسة"><figcaption>المذبح</figcaption></figure>
+      <figure class="g-photo"><img src="assets/photos/church-6.jpg" alt="صورة من الكنيسة"></figure>
     </div>
     <div class="center mt24"><a class="btn btn-outline" href="gallery.html">كل الصور</a></div>
   </div>
@@ -674,8 +675,8 @@ meet_body = page_head("الاجتماعات", "اجتماعات الخدمة و�
       <div class="card"><div class="body"><span class="date">الجمعة · ١٢:٠٠ ظهرًا</span><h4>اجتماع الخدمة العام</h4><p>اجتماع كل خدام الكنيسة: متابعة الخدمة وتوزيع المسؤوليات.</p></div></div>
       <div class="card"><div class="body"><span class="date">نصف شهري · الجمعة ٦:٠٠ م</span><h4>اجتماع الشمامسة</h4><p>اجتماع الشمامسة ومتابعة خدمة المذبح والترتيب.</p></div></div>
       <div class="card"><div class="body"><span class="date">نصف شهري · الجمعة ٦:٠٠ م</span><h4>اجتماع الشباب</h4><p>اجتماع شباب الكنيسة: عظة وترانيم وخدمة.</p></div></div>
-      <div class="card"><div class="body"><span class="date">الأحد · ٦:٣٠ م</span><h4>اجتماع القديس يوسف النجار</h4></div></div>
-      <div class="card"><div class="body"><span class="date">الأربعاء · ٦:٠٠ م</span><h4>اجتماع القديسة مريم</h4></div></div>
+      <div class="card"><div class="body"><span class="date">الأحد · ٦:٣٠ م</span><h4>اجتماع القديس يوسف النجار</h4><p>خدمة حكماء الكنيسة</p></div></div>
+      <div class="card"><div class="body"><span class="date">الأربعاء · ٦:٠٠ م</span><h4>اجتماع القديسة مريم</h4><p>اجتماع السيدات</p></div></div>
     </div>
   </div>
 </section>"""
