@@ -52,7 +52,7 @@ def head(title, desc=""):
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="كنيسة مارجرجس">
 <script src="assets/coptic.js" defer></script>
-<script src="assets/pwa.js" defer></script>
+<script src="assets/pwa.js?v=2" defer></script>
 </head>
 <body>
 <div class="review-bar">نسخة مبدئية قيد المراجعة · بعض المحتوى والمواعيد <b>تجريبية</b> وقابلة للتحديث</div>
